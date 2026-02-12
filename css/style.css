@@ -1,0 +1,226 @@
+:root {
+    --bgcolor :   #e0f7e0;
+    --fontcolor : #2f4f4f;
+    --bgGradient : #c3f9cb;
+    --onebgcolor : #28a745;
+    --navbar : #198754;
+}
+
+html {
+    scroll-behavior: smooth;
+  }
+  
+
+/* nav */
+
+.navbar {
+    width: 100%;
+    width: 100%;
+    z-index: 100;
+    position: fixed;
+}
+
+
+ nav img {
+    width: 150px;
+    height: 40px;
+}
+
+ nav {
+    padding: 10px;
+}
+
+.nav-dark {
+    background-color: var(--navbar);
+    z-index: 100;
+    transition: .3s;
+    }
+
+/* .nav-dark {
+    background-color: var(--onebgcolor)!important;
+    z-index: 100;
+    transition: .3s;
+} */
+/* end nav */
+
+/* hero */
+#hero {
+    background-color: var(--bgcolor);
+    height: 100vh;
+    padding-top: 90px;
+}
+
+#hero .icon {
+    color: black;
+}
+#hero .icon:hover {
+    color: var(--fontcolor);
+}
+
+#hero p {
+    color: var(--fontcolor);
+}
+
+#hero .bi {
+    font-size: 20px;
+    margin: 4px;
+}
+/* end hero */
+
+/* about */
+#about {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: var(--bgGradient);
+}
+
+#about .card {
+    padding: 10px;
+    border: none;
+    background-color: transparent;
+}
+
+#about .col-md-12 {
+    padding: 10px;
+}
+
+#about h1 {
+    color: var(--onebgcolor);
+    font-size: 30px;
+}
+
+#about p {
+    margin-top: 5px;
+    color: var(--fontcolor);
+}
+
+#about hr {
+    color: var(--onebgcolor);
+    border: .5px solid;
+    width: 20%;
+    margin: 0 auto;
+}
+/* end about */
+
+/* testi */
+#testimoni {
+    background-color: var(--bgcolor);
+    padding: 20px 20px;
+    text-align: justify;
+}
+#testimoni img {
+    /* background-color: var(--bgGradient); */
+    /* padding: 10px; */
+    border: 7px solid var(--onebgcolor);
+    width: 75%;
+    margin-bottom: 7px;
+}
+#testimoni .image-container {
+    position: relative;
+    /* width: 75%; */
+    width: 100%;
+    /* z-index: 1; */
+    /* background-color: aqua; */
+}
+
+#testimoni .image-container img {
+    width: 100%;
+    height: auto;
+    transition: 0.3s ease-in;
+    display: block;
+    /* z-index: -2; */
+}
+#testimoni .image-container img:hover {
+    /* transform: scale(1.1); */
+}
+#testimoni .image-container:hover .info article {
+    /* opacity: 1;  */
+    /* Artikel terlihat saat gambar di-hover */
+}
+#testimoni .info article {
+    position: absolute;
+    z-index: 1;
+    padding: 10px;
+    top: 0;
+    right: 0;
+    padding: ;
+    margin-top: 7px;
+    margin-right: 6px;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, 0.8);
+    /* opacity: 0;  */
+    /* Awalnya artikel tidak terlihat */
+    /* transition: opacity 0.3s ease;  */
+    /* Transisi untuk perubahan opasitas */
+}
+
+#testimoni .info article p {
+    border-left: 2px solid red;
+    padding-left: 10px;
+}
+#testimoni .info article .p2 {
+    border-right: 2px solid red;
+    padding-right: 10px;
+    border-left: none;
+}
+/* end testi */
+
+
+/* ptn tra/mper */
+#ptnModern {
+    padding: 20px 20px;
+    /* background-color: var(--bgGradient); */
+}
+#ptnModern .col-lg-5 {
+    display: flex;
+    justify-content: center;
+    /* background-color: red !important; */
+}
+#ptnModern img {
+    aspect-ratio: 1/1;
+    width: 70%;
+}
+#ptnModern img {
+display: block;
+margin-left: auto;
+margin-right: auto;
+/* filter: drop-shadow(0px 15px 10px aqua); */
+}
+/* end ptn tra/mper */
+
+/* hsltanam */
+#hsltanam {
+    background-color: var(--bgGradient);
+    padding: 20px 20px;
+    text-align: center;
+}
+
+#hsltanam .center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-direction: column; */
+}
+
+#hsltanam .center .center2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-direction: none; */
+
+}
+
+#hsltanam .circle {
+    background-color: var(--onebgcolor);
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+#hsltanam .circle img{
+    /* background-color: var(--onebgcolor); */
+    width: 150px;
+}
+/* hsltanam */
